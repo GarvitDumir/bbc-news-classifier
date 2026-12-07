@@ -6,7 +6,7 @@ that predicts the category of a news article using
 Machine Learning.
 
 ## 🚀 Live Demo
-[Try BBC News Classifier](https://bbc-news-classifier-garvitdumir.streamlit.app/)
+[Try BBC News Classifier](https://bbc-news-classifier-kb83jqyz9hjrewfnbdecq9.streamlit.app/)
 
 ## 📌 Project Overview
 
